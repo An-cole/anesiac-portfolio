@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Anesia Creative Portfolio</title>
+
+  <!-- Font -->
+  <link href="https://fonts.cdnfonts.com/css/baby-gemoy" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="aboutmestyle.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <h1 class="site-title">Anesia Creative Portfolio</h1>
+
+  <nav class="nav-menu">
+    <a href="index.html">Home</a>
+    <a href="Graphics.html">Graphic Design</a>
+    <a href="videoedits.html">Video Edits</a>
+    <a href="UIdesigns.html">UI/UX Designs</a>
+    <a href="Illustrations.html">Illustrations</a>
+	<a href="animation.html">Animations</a>
+    <a href="aboutme.html" class="active">About Me</a>
+  </nav>
+</header>
+
+<main>
+  <section class="about">
+
+    <h2 class="about-title">About Me</h2>
+
+    <div class="about-card">
+	<div class="about-image">
+		<img src="neicy.jpg" alt="Cartoon illustration of Anesia">
+	</div>
+      <div class="about-text">
+        <h3>Hello! I’m Anesia 👋</h3>
+        <p>
+          I’m a creative designer and illustrator with a deep love for visual storytelling,
+          playful aesthetics, and meaningful design. Ever since I was a child, I’ve been
+          drawn to stories, whether through drawing characters, imagining scenes,
+          or getting lost in movies that made me feel something powerful.
+        </p>
+
+        <p>
+          My work spans graphic design, illustration, video editing, animation,
+          and UI/UX. I don’t just create visuals, I build experiences. I believe
+          every interface, animation, or design should guide people through a story,
+          just like a great film does.
+        </p>
+
+        <p>
+          Movies have shaped the way I think creatively. They’ve taught me about pacing,
+          emotion, atmosphere, and composition. One quote that truly resonates with me
+          comes from Raymond Reddington in <em>The Blacklist</em>:
+          <strong>“Fear is a liar. It activates the enemy.”</strong>
+          That mindset reminds me to create boldly, take risks, and never let fear
+          limit my creativity.
+        </p>
+
+        <p>
+          I’m also inspired by Taylor Swift’s storytelling, her ability to craft worlds,
+          emotions, and vivid narratives through small details reinforces my belief
+          that design isn’t just visual, it’s emotional.
+        </p>
+
+        <p>
+          I’m always exploring new styles, experimenting with color, and learning
+          how to push my creativity further, because at my core, I’m a storyteller
+          who happens to design.
+        </p>
+		
+        <p>
+		Contact Info </br>
+		Email: anesiacolekerriann123@gmail.com / kerribusicole.03@gmail.com</br>
+		<a href="https://www.instagram.com/neicy_c21/" target="_blank">
+  Visit my Instagram
+</a>
+
+        </p>
+      </div>
+
+      <div class="about-details">
+        <h4>What I Do</h4>
+        <ul>
+          <li>🎨 Illustration & Digital Art</li>
+          <li>🖌️ Graphic Design</li>
+          <li>🎬 Video Editing & Motion</li>
+          <li>🎞️ Animation</li>
+          <li>💻 UI / UX Design</li>
+        </ul>
+
+        <h4>Tools I Use</h4>
+        <ul>
+          <li>Adobe Photoshop</li>
+          <li>Illustrator</li>
+          <li>After Effects</li>
+         <!-- <li>Procreate</li>-->
+          <li>Figma</li>
+		  <li>Canva</li>
+          <li>OpenToonz</li>
+          <li>Sketchbook</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </section>
+</main>
+
+
+
+<!-- CONFETTI LIBRARY -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  const imageContainer = document.querySelector(".about-image");
+
+  if (imageContainer) {
+    imageContainer.addEventListener("click", function() {
+
+      const rect = imageContainer.getBoundingClientRect();
+
+      confetti({
+        particleCount: 120,
+        spread: 80,
+        origin: {
+          x: (rect.left + rect.width / 2) / window.innerWidth,
+          y: (rect.top + rect.height / 2) / window.innerHeight
+        }
+      });
+
+    });
+  }
+
+});
+</script>
+
+
+</body>
+
+</html>

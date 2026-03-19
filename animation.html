@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animation | Anesia Creative Portfolio</title>
+
+  <!-- Font -->
+  <link href="https://fonts.cdnfonts.com/css/baby-gemoy" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="animationstyle.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <h1 class="site-title">Anesia Creative Portfolio</h1>
+
+  <nav class="nav-menu">
+    <a href="index.html">Home</a>
+    <a href="Graphics.html">Graphic Design</a>
+    <a href="videoedits.html">Video Edits</a>
+    <a href="animation.html" class="active">Animation</a>
+    <a href="Illustrations.html">Illustrations</a>
+    <a href="aboutme.html">About Me</a>
+  </nav>
+</header>
+</br></br>
+<div class="portfolio-grid">
+
+    <!-- PROJECT 1 -->
+    <div class="project-card">
+      <img src="iltmit.png" alt="Poo bear">
+      <div class="project-info">
+        <h3>Move It Poo Bear</h3>
+        <p>
+This short animation features Pooh Bear dancing and singing "I Like to Move It," radiating joy and energy, only for the mood to shift when rain begins to fall, leaving him sad and crying. I illustrated and animated the entire scene, including hand-drawn trees, dynamic clouds, and other environmental elements to bring the story to life. The project highlights my ability to combine animation, storytelling, and visual design to evoke emotions and engage viewers.
+
+This short animation features Pooh Bear dancing and singing "I Like to Move It," radiating joy and energy, only for the mood to shift when rain begins to fall, leaving him sad and crying. I illustrated and animated the entire scene, including hand-drawn trees, dynamic clouds, and other environmental elements to bring the story to life. The project highlights my ability to combine animation, storytelling, and visual design to evoke emotions and engage viewers.
+</p>
+
+        <button class="btn open-video" data-video="ray1.mp4">
+          View Project
+        </button>
+      </div>
+    </div>
+    <div class="project-card">
+      <img src="car1.png" alt="mycar">
+      <div class="project-info">
+        <h3>My New Car</h3>
+        <p>Created a short animation in OpenToonz featuring a 
+		car driving through a countryside scene. This simple project explored movement, 
+		timing, and playful cartoon styling, serving as an introduction 
+		to animation techniques and visual storytelling.</p>
+
+        <button class="btn open-video" data-video="drive.mp4">
+          View Project
+        </button>
+      </div>
+    </div>
+    <!-- PROJECT 2 -->
+    <div class="project-card">
+      <img src="birdst.png" alt="Typography">
+      <div class="project-info">
+        <h3>I love Birds</h3>
+        <p>Experimented with mouth animation and lip-syncing in OpenToonz, 
+		focusing on matching movement to spoken words. This short project explored timing, 
+		expression, and the subtle details that make animated speech feel natural and believable.</p>
+
+        <button class="btn open-video" data-video="birds.mp4">
+          View Project
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- VIDEO MODAL -->
+<div class="video-modal" id="videoModal">
+  <span class="close-video">&times;</span>
+
+ <video id="modalVideo" controls autoplay></video>
+
+</div>
+
+<script>
+const modal = document.getElementById("videoModal");
+const modalVideo = document.getElementById("modalVideo");
+const buttons = document.querySelectorAll(".open-video");
+const closeBtn = document.querySelector(".close-video");
+
+buttons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    const src = btn.getAttribute("data-video");
+
+    modalVideo.src = src;
+    modalVideo.load();   // 🔥 force reload (important)
+    
+    modal.style.display = "flex";
+    modalVideo.play();
+  });
+});
+
+function closeModal() {
+  modal.style.display = "none";
+  modalVideo.pause();
+  modalVideo.src = "";
+}
+
+closeBtn.onclick = closeModal;
+
+modal.addEventListener("click", e => {
+  if (e.target === modal) closeModal();
+});
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") closeModal();
+});
+</script>
+
+
+
+</body>
+</html>

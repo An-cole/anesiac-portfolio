@@ -1,0 +1,123 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fdf7ff, #eef6ff);
+  color: #333;
+}
+
+/* HEADER */
+.site-header {
+  background: linear-gradient(90deg, #cdb4ff, #bde0fe);
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom-left-radius: 45px;
+  border-bottom-right-radius: 45px;
+}
+
+.site-title {
+  font-family: 'Baby Gemoy', sans-serif;
+  font-size: 3.2rem;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+/* NAV */
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  background: rgba(255,255,255,0.6);
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: #6a4c93;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  background: #ffffff;
+  color: #ff5fa2;
+  transform: translateY(-3px);
+}
+
+/* HERO */
+.hero {
+  padding: 90px 10% 60px;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #ff5fa2, #4dabff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-tagline {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+/* OVERVIEW */
+.overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  padding: 60px 10%;
+}
+
+.overview-card {
+  background: #ffffff;
+  padding: 30px;
+  text-align: center;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #5a2a82;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  transition: 0.4s ease;
+}
+
+.overview-card:hover {
+  transform: translateY(-10px) rotate(-2deg);
+  box-shadow: 0 25px 45px rgba(77, 171, 255, 0.35);
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 70px 20px 100px;
+}
+
+.cta p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  background: linear-gradient(90deg, #ff5fa2, #4dabff);
+  color: #ffffff;
+  padding: 14px 32px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: scale(1.05);
+}

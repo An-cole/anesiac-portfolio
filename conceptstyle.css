@@ -1,0 +1,170 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: "Pangolin", sans-serif;
+  background: linear-gradient(180deg, #f7f2ff, #efe6ff);
+  color: #3b2357;
+}
+
+/* HEADER */
+.site-header {
+  background: linear-gradient(90deg, #cdb4ff, #ffc8dd);
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.site-header h1 {
+  font-family: "Baby Gemoy", sans-serif;
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+/* NAV */
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #5a2a82;
+}
+
+.nav-menu a:hover {
+  color: #9b5de5;
+}
+
+/* SECTION */
+.concept-section {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.concept-section h2 {
+  font-family: "Cooper Black", serif;
+  font-size: 3rem;
+  margin-bottom: 25px;
+  animation: colorCycle 6s infinite ease-in-out;
+}
+
+@keyframes colorCycle {
+  0% { color: #ffafcc; }
+  25% { color: #b983ff; }
+  50% { color: #6a0dad; }
+  75% { color: #cdb4ff; }
+  100% { color: #ffafcc; }
+}
+
+/* INTRO */
+.intro-bubble {
+  display: inline-block;
+  max-width: 760px;
+  padding: 18px 30px;
+  margin: 20px auto 70px;
+  background: linear-gradient(135deg, #ffffff, #f3e8ff);
+  border-radius: 40px;
+  box-shadow: 0 15px 35px rgba(155, 93, 229, 0.25);
+}
+
+/* CONCEPT PROJECT */
+.concept-project {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 50px;
+  align-items: center;
+  margin-bottom: 100px;
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.concept-project.reverse {
+  grid-template-columns: 1fr 1.2fr;
+}
+
+.concept-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  overflow: visible;
+}
+
+.concept-images img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(155, 93, 229, 0.35);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+}
+.concept-images img:hover {
+  transform: scale(1.15);
+  box-shadow: 0 35px 70px rgba(155, 93, 229, 0.45);
+  z-index: 5;
+}
+
+
+/* TEXT */
+.concept-text h3 {
+  font-size: 2rem;
+  color: #6a0dad;
+  margin-bottom: 15px;
+}
+
+.concept-text p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .concept-project,
+  .concept-project.reverse {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+/* Modal background */
+.image-modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  justify-content: center;
+  align-items: center;
+}
+
+/* Big image */
+.modal-content {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 20px;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+  animation: zoomIn 0.35s ease;
+}
+
+/* Close button */
+.close-modal {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  font-size: 3rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Animation */
+@keyframes zoomIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Cursor hint */
+.zoomable {
+  cursor: zoom-in;
+}
